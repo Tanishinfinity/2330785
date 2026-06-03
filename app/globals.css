@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@theme {
+  --color-background: light hsl(0 0% 100%) / dark hsl(0 0% 8%);
+  --color-foreground: light hsl(0 0% 3%) / dark hsl(0 0% 98%);
+  --color-card: light hsl(0 0% 100%) / dark hsl(0 0% 12%);
+  --color-card-foreground: light hsl(0 0% 3%) / dark hsl(0 0% 98%);
+  --color-primary: hsl(217 93% 54%);
+  --color-primary-foreground: light hsl(0 0% 100%) / dark hsl(0 0% 8%);
+  --color-secondary: hsl(160 84% 39%);
+  --color-secondary-foreground: light hsl(0 0% 100%) / dark hsl(0 0% 98%);
+  --color-accent: hsl(45 93% 47%);
+  --color-accent-foreground: light hsl(0 0% 3%) / dark hsl(0 0% 8%);
+  --color-success: hsl(142 76% 36%);
+  --color-success-foreground: light hsl(0 0% 100%) / dark hsl(0 0% 98%);
+  --color-warning: hsl(38 92% 50%);
+  --color-warning-foreground: light hsl(0 0% 3%) / dark hsl(0 0% 8%);
+  --color-error: hsl(0 84% 60%);
+  --color-error-foreground: light hsl(0 0% 100%) / dark hsl(0 0% 98%);
+  --color-muted: light hsl(0 0% 96%) / dark hsl(0 0% 20%);
+  --color-muted-foreground: light hsl(0 0% 45%) / dark hsl(0 0% 60%);
+  --color-border: light hsl(0 0% 92%) / dark hsl(0 0% 18%);
+  --color-input: light hsl(0 0% 92%) / dark hsl(0 0% 18%);
+  --color-ring: hsl(217 93% 54%);
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
